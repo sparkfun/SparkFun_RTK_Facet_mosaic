@@ -493,8 +493,8 @@ This 4-pin [Qwiic connector](https://www.sparkfun.com/qwiic) exposes the I^2^C b
 It's built in! Housed under the dome of the RTK Facet mosaic is a surveyor grade L1/L2/L5 antenna. This antenna is a unique combination of elements designed to receive the GNSS signals (L1/L2/L5).
 
 <figure markdown>
-[![SparkFun RTK Facet mosaic Antenna Reference Point](https://cdn.sparkfun.com/r/500-500/assets/learn_tutorials/2/5/8/3/SparkFun_RTK_Facet_L-Band_ARP.jpg)](https://cdn.sparkfun.com/assets/learn_tutorials/2/5/8/3/SparkFun_RTK_Facet_L-Band_ARP.jpg)
-<figcaption markdown>SparkFun RTK Facet mosaic Antenna Reference Points</figcaption>
+[![RTK Facet mosaic antenna reference point and L1/L2 phase centers](./assets/img/hookup_guide/antenna_reference_point.png){ width="700" }](./assets/img/hookup_guide/antenna_reference_point.png "Click to enlarge")
+<figcaption markdown>The antenna reference point (ARP) is the bottom of the housing, at the threaded insert.</figcaption>
 </figure>
 
 The built-in antenna has an antenna phase center (APC) of 69mm from the base of the device to the measuring point of the L1 antenna and an APC of 68mm to the measuring point of the L2 antenna.
